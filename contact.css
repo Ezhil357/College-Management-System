@@ -1,0 +1,686 @@
+.headernav {
+  width: 100%; /* Make the header width dynamic */
+  background-color: brown;
+  height: 50px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0px;
+}
+.aff {
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  position: absolute;
+  left: 5px;
+}
+select,
+.select2 {
+  color: white;
+  font-size: 16px;
+  border: 2px solid #eaea0b;
+  border-radius: 5px;
+  background-color: brown;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-right: 10px; /* Add spacing for small screens */
+}
+select:focus,
+.select2:focus {
+  outline: none;
+  border-color: #007bff;
+}
+.naac, .nirf, .aishe, .contact {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.contact:hover {
+  color: yellow;
+ 
+}
+.select {
+  position: absolute;
+  left: 1000px;
+  top: 15px;
+}
+.naac {
+  position: absolute;
+  top: 19px;
+  left: 1100px;
+}
+.nirf {
+  position: absolute;
+  top: 19px;
+  left: 1175px;
+}
+.aishe {
+  position: absolute;
+  top: 19px;
+  left: 1240px;
+}
+.select2 {
+  position: absolute;
+  left: 1310px;
+  top: 15px;
+}
+.contact {
+  position: absolute;
+  top: 19px;
+  left: 1410px;
+}
+@media (max-width: 768px) {
+  .headernav {
+      height: 200px;
+      text-align: center;
+      padding: 10px 0;
+      position: relative;
+     left: -10px;
+     top:0px;
+     width: 110%;
+  }
+  .aff {
+      font-size: 14px;
+      text-align: center;
+      display: block;
+      margin-bottom: 5px;
+      position: relative;
+      
+  }
+  select, .select2, .naac, .nirf, .aishe, .contact {
+      position: static;
+      display: block;
+      width: 80%;
+      margin: 5px auto;
+      text-align: center;
+  }
+  select, .select2 {
+      font-size: 14px;
+  }
+  .naac, .nirf, .aishe, .contact {
+      font-size: 14px;
+      padding: 5px 0;
+  }
+}
+.logo {
+  position: absolute;
+  left: 255px;
+  top: 80px;
+  width: 120px;
+}
+.nameofthecollege {
+  color: #333;
+  font-size: 50px;
+  position: absolute;
+  left: 350px;
+  top: 60px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: lighter;
+}
+.auto {
+  position: absolute;
+  top: 130px;
+  left: 620px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: lighter;
+  font-size: 23px;
+}
+@media (max-width: 768px) {
+  .logo {
+      position: relative;
+      display: block;
+      margin: 10px auto;
+      width: 80px;
+      left: -250px;
+      top: 155px; /* Adjusted for smaller screens */
+  }
+  .nameofthecollege {
+      position: relative;
+      font-size: 30px; /* Reduced size for better fit */
+      text-align: center;
+      display: block;
+      margin: 10px auto;
+      left: 45px;
+      top: 200px;
+  }
+  .auto {
+      position: relative;
+      font-size: 20px; /* Adjusted for mobile */
+      text-align: center;
+      display: block;
+      margin: 5px auto;
+      left: 30px;
+      top: 250px;
+  }
+}
+.home {
+  width: 100%; /* Make header width dynamic */
+  background:linear-gradient(brown,rgb(138, 138, 7));
+  height: 50px;
+  position: absolute;
+  left: 0;
+  top: 200px;
+}
+.h, .about, .governance, .department, .programmes, .research, .facilities, .activities, .exam, .alu, .rti, .place {
+  position: absolute;
+  top: 19px;
+  color: white;
+  text-decoration: none;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.about:hover
+{
+  color: yellow;
+}
+.h { left: 60px; }
+.about { left: 150px; }
+.governance { left: 240px; }
+.department { left: 390px; }
+.programmes { left: 540px; }
+.research { left: 680px; }
+.facilities { left: 800px; }
+.activities { left: 910px; }
+.exam { left: 1020px; }
+.alu { left: 1160px; }
+.rti { left: 1270px; }
+.place { left: 1340px; }
+/* .contact-card1
+{
+  position: absolute;
+  left: 150px;
+  border: 1px solid #ddd;
+  border-radius: 40px;
+  box-shadow: 2px 2px 2px 2px rgb(172, 167, 167);
+}
+.contact-card2
+{
+  position: absolute;
+  left: 500px;
+  border: 1px solid #ddd;
+  border-radius: 40px;
+  box-shadow: 2px 2px 2px 2px rgb(172, 167, 167);
+
+}
+.contact-card3
+{
+  position: absolute;
+  left: 800px;
+  border: 1px solid #ddd;
+  border-radius: 40px;
+  box-shadow: 2px 2px 2px 2px rgb(172, 167, 167);
+}
+.contact-card4
+{
+  position: absolute;
+  left: 1000px;
+  border: 1px solid #ddd;
+  border-radius: 40px;
+  box-shadow: 2px 2px 2px 2px rgb(172, 167, 167);
+}
+ */
+
+
+
+/* Contact Section */
+.contact-section {
+  background: white;
+  width: 90%;
+  max-width: 1100px;
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: absolute;
+  top: 300px;
+  left: 165px;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.section-subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Contact Form */
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  max-width: 45%;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  
+
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.input-group:hover {
+  border-color: #ff5e62;
+}
+
+.input-group i {
+  color: #ff5e62;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.input-group input, 
+.input-group textarea {
+  border: none;
+  outline: none;
+  width: 100%;
+  background: transparent;
+  font-size: 14px;
+  padding: 8px;
+}
+
+textarea {
+  resize: none;
+}
+
+/* Send Button */
+.btn {
+  background: #ff5e62;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.btn:hover {
+  background: #ff2e4d;
+}
+
+/* Google Map */
+.contact-map {
+  flex: 1;
+  min-width: 600px;
+  max-width: 50%;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 420px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .row {
+      flex-direction: column;
+      align-items: center;
+  }
+  
+  .contact-form, .contact-map {
+      max-width: 100%;
+  }
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 14px;
+  padding-bottom: 10px;
+}
+
+.aff, .auto {
+  flex: 1;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Logo & College Name */
+.header-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+}
+
+.nameofcollege {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-top: 10px;
+}
+
+/* Styling for Select Dropdowns */
+.dropdown {
+  color: white;
+  font-size: 16px;
+  border: 2px solid #eaea0b;
+  border-radius: 5px;
+  background-color: brown;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Styling for Navigation Links */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+  background: #ffcc00;
+  border-radius: 5px;
+}
+
+/* Secondary Navigation Bar */
+
+
+/* Menu Items */
+.nav-item {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-item:hover {
+  background: #ffcc00;
+  border-radius: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .header-top {
+      flex-direction: column;
+      text-align: center;
+      
+  }
+
+  .header-main {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .nav-links {
+      flex-direction: column;
+      gap: 10px;
+  }
+
+  .dropdown {
+      width: 80%;
+      text-align: center;
+  }
+
+  .main-nav {
+      flex-direction: column;
+      gap: 5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo {
+      width: 60px;
+  }
+
+  .nameofcollege {
+      font-size: 18px;
+  }
+
+  .nav-links {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .nav-links a, .dropdown {
+      font-size: 14px;
+  }
+
+  .nav-item {
+      font-size: 12px;
+  }
+}
+
+.footer {
+  background: rgb(10, 10, 98);
+  color: white;
+  padding: 50px 5%;
+  text-align: center;
+  position: absolute;
+  top: 1300px;
+  left: -8px;
+  width:90.6%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Footer Container */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Footer Sections */
+.footer-about, .footer-links, .footer-contact, .footer-social {
+  flex: 1;
+  min-width: 250px;
+  max-width: 25%;
+}
+
+/* Section Titles */
+.footer h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #ffcc00;
+}
+
+/* Footer About */
+.footer-about p {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.8;
+}
+
+/* Quick Links */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 8px 0;
+  list-style: none;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffcc00;
+}
+
+/* Contact Section */
+.footer-contact p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* Social Icons */
+.footer-social .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-social a {
+  color: white;
+  font-size: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.footer-social a:hover {
+  transform: scale(1.2);
+  color: #ffcc00;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .footer-container {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .footer-about, .footer-links, .footer-contact, .footer-social {
+      max-width: 100%;
+  }
+}
+/* Contact Container */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  position: absolute;
+  top: 980px;
+  left:250px;
+}
+
+/* Contact Cards */
+.contact-card {
+  background: white;
+  width: 250px;
+  height: 140px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: 0.3s;
+  text-align: center;
+  
+}
+
+.contact-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.contact-card img {
+  width: 30px;
+  height: 40px;
+  position: absolute;
+  top:10px;
+  left: 115px;
+  
+}
+
+.card-info {
+  padding: 15px;
+}
+
+.card-info p {
+  font-size: 14px;
+  color: #666;
+  
+  width: 180px;
+  padding-left: 20px;
+  padding-top: 0px;
+}
+
+.card-info a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
+
+.card-info a:hover {
+  color: #ff5e62;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-container {
+      flex-direction: column;
+      align-items: center;
+  }
+}
+.enroll
+{
+    width: 100%;
+    height: 25%;
+    background-color: brown;
+    position: absolute;
+    top: 1150px;
+    left: 0px;
+}
+.enrolltext
+{
+    color: yellow;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+.enrollexperience
+{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
